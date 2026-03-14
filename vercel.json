@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://edusmart-backend-nylp.onrender.com/api/:path*"
+    }
+  ]
+}
